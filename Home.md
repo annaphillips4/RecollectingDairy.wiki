@@ -5,4 +5,4 @@ Welcome to the RecollectingDairy wiki!
 * [User Stories](https://github.com/annaphillips4/RecollectingDairy/wiki/User-Stories)
 * [Backend Routes](https://github.com/annaphillips4/RecollectingDairy/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/annaphillips4/RecollectingDairy/wiki/Frontend-routes)
-* []()
+* [Redux State](https://github.com/annaphillips4/RecollectingDairy/wiki/Redux-State)
